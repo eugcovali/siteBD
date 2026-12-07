@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unitatea 1: Elemente de proiectare a BD | Baze de date</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="brand">BD<span>.CEITI</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">Acasă</a></li>
+          <li><a href="u1-proiectare.html" class="active">Lecții de Teorie</a></li>
+          <li><a href="../laboratoare/index.html">Laboratoare &amp; SI</a></li>
+          <li><a href="../proiecte-lectii/proiect-u1.html">Proiecte de lecții</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="breadcrumb"><a href="../index.html">Acasă</a> / Lecții de Teorie / Unitatea 1</p>
+
+    <article class="section">
+      <h2>Unitatea 1: Elemente de proiectare a bazei de date (Săptămâna 1)</h2>
+
+      <div class="callout">
+        <strong>Unitate de competență (UC1):</strong> Realizarea etapelor de proiectare a bazei de date.<br>
+        <strong>Abilități vizate:</strong> Identificarea cerințelor utilizatorilor (A1), definirea obiectelor BD (A2),
+        definirea regulilor de integritate (A3), descrierea ariei informaționale (A4).
+      </div>
+
+      <div class="card">
+        <h3>1.1 Etapele proiectării unei baze de date</h3>
+        <p>O bază de date bine proiectată elimină redundanța, asigură acuratețea datelor și răspunde eficient cerințelor de raportare. Procesul de proiectare parcurge următorii pași:</p>
+        <ol style="margin: 0.75rem 0 1rem 1.5rem;">
+          <li><strong>Determinarea scopului bazei de date:</strong> formularea clară a obiectivelor, utilizatorilor și rapoartelor necesare.</li>
+          <li><strong>Găsirea și organizarea informațiilor necesare:</strong> colectarea formularelor existente și fragmentarea datelor în elemente atomice (ex. <em>Nume</em> și <em>Prenume</em> separat).</li>
+          <li><strong>Împărțirea informațiilor în tabele (entități):</strong> gruparea datelor pe subiecte majore (ex. <em>Clienți</em>, <em>Produse</em>, <em>Comenzi</em>).</li>
+          <li><strong>Transformarea elementelor în coloane (atribute) și specificarea cheilor primare:</strong> alegerea unui identificator unic (<code>ID_Produs</code>, <code>ID_Comanda</code>).</li>
+          <li><strong>Configurarea relațiilor și a regulilor de integritate:</strong> legarea tabelelor prin chei externe și impunerea constrângerilor.</li>
+          <li><strong>Rafinarea proiectării și aplicarea regulilor de normalizare:</strong> verificarea structurii cu date eșantion și aplicarea formelor normale (FN1–FN3).</li>
+        </ol>
+
+        <h3>1.2 Aria informațională a bazei de date</h3>
+        <p>
+          <strong>Aria informațională</strong> reprezintă descrierea detaliată a domeniului real modelat: entitățile implicate,
+          fluxurile de documente, operațiile efectuate de utilizatori și constrângerile organizaționale (reguli de integritate).
+        </p>
+
+        <h3>Resursă de aprofundare</h3>
+        <p>
+          Consultați ghidul oficial:
+          <a href="https://support.microsoft.com/ro-ro/access/database-design-basics" target="_blank" rel="noopener">
+            Microsoft Support – Noțiuni de bază despre proiectarea bazelor de date
+          </a>.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="../index.html">← Înapoi la pagina principală</a> | <a href="u2-notiuni-sgbd.html">Unitatea 2 →</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
